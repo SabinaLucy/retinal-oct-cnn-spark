@@ -1,0 +1,17 @@
+# Local environments and notebook checkpoints
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+# Raw dataset and generated patient-level artifacts
+dataset/*
+!dataset/README.md
+*.zip
+*.keras
+*.h5
+patient_manifest.csv
+image_sha256_manifest.csv
+exact_duplicate_images.csv
+final_test_predictions.csv
+misclassified_images.csv
