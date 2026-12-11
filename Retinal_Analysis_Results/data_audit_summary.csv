@@ -1,0 +1,16 @@
+Audit_Check,Result
+Total rows,12108
+Expected rows,12108
+Row count correct,True
+Missing columns,[]
+All required columns present,True
+Total missing values,0
+Actual classes,"['CNV', 'DME', 'DRUSEN', 'NORMAL']"
+Predicted classes,"['CNV', 'DME', 'DRUSEN', 'NORMAL']"
+Prediction mismatches,0
+Invalid probability sums,0
+Invalid probability ranges,0
+Duplicate path records,0
+Blank paths,0
+Invalid actual labels,0
+Invalid predicted labels,0

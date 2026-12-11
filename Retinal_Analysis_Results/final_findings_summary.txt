@@ -1,0 +1,14 @@
+
+FINAL OCT MODEL EVALUATION
+
+Dataset:
+Number of evaluated images: 12108
+
+Overall Accuracy:
+85.45%
+
+Class Order:
+['CNV', 'DME', 'DRUSEN', 'NORMAL']
+
+Misclassified Images:
+1762

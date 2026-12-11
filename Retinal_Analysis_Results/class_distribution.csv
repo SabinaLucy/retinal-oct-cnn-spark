@@ -1,0 +1,5 @@
+Class,Actual_Count,Predicted_Count,Difference
+CNV,5575,4420,-1155
+DME,1456,1447,-9
+DRUSEN,1233,1901,668
+NORMAL,3844,4340,496
