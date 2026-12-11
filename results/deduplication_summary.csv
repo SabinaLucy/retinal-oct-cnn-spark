@@ -1,0 +1,4 @@
+split,Original images,Deduplicated images,Removed images,Final percentage
+train,57068,52325,4743,68.24
+val,13818,12244,1574,15.97
+test,13598,12108,1490,15.79

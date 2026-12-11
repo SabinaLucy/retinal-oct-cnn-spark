@@ -1,0 +1,6 @@
+Experiment,Epochs,Best Epoch,Validation Accuracy (%),Validation Loss
+Higher dropout,14,11,85.9,0.4034
+Higher resolution,20,17,84.05,0.4157
+Baseline,15,12,84.49,0.4345
+Translation augmentation,17,14,81.11,0.5111
+Lower learning rate,6,3,32.26,1.9648

@@ -1,0 +1,4 @@
+split,images,percentage,unique_identifiers
+train,57068,67.55,3259
+val,13818,16.36,699
+test,13598,16.1,699

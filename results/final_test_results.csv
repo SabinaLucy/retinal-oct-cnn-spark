@@ -1,0 +1,2 @@
+Model,Dropout,Image Size,Test Images,Test Accuracy,Test Loss
+Higher dropout CNN,0.5,128,12108,0.8544763922691345,0.41627201437950134

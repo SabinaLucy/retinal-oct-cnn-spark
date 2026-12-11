@@ -1,0 +1,13 @@
+source_split,label,image_count,patient_count,mean_file_kb
+test,CNV,242,122,51.6
+test,DME,242,161,54.2
+test,DRUSEN,242,137,46.1
+test,NORMAL,242,213,38.9
+train,CNV,37205,791,70.2
+train,DME,11348,709,73.1
+train,DRUSEN,8616,713,59.1
+train,NORMAL,26315,3407,63.6
+val,CNV,8,7,51.7
+val,DME,8,5,50.7
+val,DRUSEN,8,6,50.1
+val,NORMAL,8,7,36.7

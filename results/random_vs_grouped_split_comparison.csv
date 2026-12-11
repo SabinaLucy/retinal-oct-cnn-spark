@@ -1,0 +1,3 @@
+Method,Train images,Validation images,Test images,Train-Val shared IDs,Train-Test shared IDs,Val-Test shared IDs
+Random image split,53673,11502,11502,2856,2864,2115
+Identifier-grouped split,52325,12244,12108,0,0,0
